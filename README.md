@@ -2,6 +2,8 @@
 
 Okay so basically this is a glass morphism effect that actually looks good (no cap).
 
+https://github.com/user-attachments/assets/34b2c679-2ff6-48e4-a2c4-a24460c3ccac
+
 ## What is this?
 
 You know those fancy glass effects you see on modern UIs? Yeah, this is that but with some extra sauce. It's a liquid glass effect that uses SVG filters to create chromatic aberration and displacement effects. Think of it like looking through warped glass that splits light into RGB channels.
